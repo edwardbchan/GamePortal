@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "GamePortal/lib/core.jar",
+        "GamePortal/**/*.jar"
+    ]
+}
